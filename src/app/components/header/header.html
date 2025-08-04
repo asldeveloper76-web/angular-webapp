@@ -1,0 +1,36 @@
+<header class="custom-header">
+  <!-- Menu Icon for Mobile -->
+  <mat-icon class="menu-icon" (click)="toggleMobileMenu()">menu</mat-icon>
+
+  <!-- Search Bar -->
+  <div class="search-container">
+    <mat-icon class="search-icon">search</mat-icon>
+    <input matInput placeholder="Search" class="search-input" />
+  </div>
+
+  <!-- Right Side (Icons & Profile) -->
+  <div class="header-right">
+    <!-- Message & Notification (hidden if mobile menu is open) -->
+    <ng-container *ngIf="!isMobileMenuOpen">
+      <button mat-icon-button class="icon-btn">
+        <mat-icon>mail</mat-icon>
+        <span class="red-dot"></span>
+      </button>
+
+      <button mat-icon-button class="icon-btn">
+        <mat-icon>notifications</mat-icon>
+      </button>
+    </ng-container>
+
+    <!-- Profile Section -->
+    <div class="profile">
+      <img src="https://i.pravatar.cc/32" alt="Profile" class="avatar" />
+      <div class="profile-info" *ngIf="!isSmallScreen">
+        <div class="name">Jane Cooper</div>
+        <div class="email">jane234@example.com</div>
+      </div>
+      <mat-icon class="dropdown-icon">expand_more</mat-icon>
+    </div>
+  </div>
+</header>
+

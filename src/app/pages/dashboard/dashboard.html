@@ -1,0 +1,88 @@
+<mat-sidenav-container class="layout-container">
+  <!-- Sidebar -->
+  <mat-sidenav #sidenav mode="side" class="sidebar" [opened]="!isMobile">
+    <div class="logo">ASL Wallets</div>
+
+    <nav>
+      <button mat-button routerLink="/home">
+        <mat-icon>dashboard</mat-icon> Dashboard
+      </button>
+      <button mat-button routerLink="/order">
+        <mat-icon>shopping_cart</mat-icon> Order
+      </button>
+      <button mat-button routerLink="/product">
+        <mat-icon>inventory_2</mat-icon> Product
+      </button>
+      <button mat-button routerLink="/expenses">
+        <mat-icon>group</mat-icon> Customer
+      </button>
+      <button mat-button routerLink="/home">
+        <mat-icon>badge</mat-icon> Employee
+      </button>
+      <button mat-button routerLink="/itemProduct">
+        <mat-icon>receipt</mat-icon> Billing
+      </button>
+      <button mat-button routerLink="/card">
+        <mat-icon>analytics</mat-icon> Analytics
+      </button>
+      <button mat-button routerLink="/setting">
+        <mat-icon>settings</mat-icon> Setting
+      </button>
+      <button mat-button routerLink="/home">
+        <mat-icon>help</mat-icon> Help
+      </button>
+    </nav>
+
+    <div class="logout">
+      <button mat-button>
+        <mat-icon>logout</mat-icon> Log out
+      </button>
+    </div>
+  </mat-sidenav>
+
+  <!-- Main Content -->
+  <mat-sidenav-content>
+    <!-- Header -->
+    <mat-toolbar class="top-header">
+  <!-- Toggle menu icon on mobile -->
+  <button mat-icon-button (click)="sidenav.toggle()" *ngIf="isMobile">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <!-- Search box always visible (optional: hide on mobile if needed) -->
+  <!-- Search Bar -->
+  <div class="search-container">
+    <mat-icon class="search-icon">search</mat-icon>
+    <input matInput placeholder="Search" class="search-input" />
+  </div>
+
+  <span class="spacer"></span>
+
+  <!-- Always show notifications icon -->
+
+
+  <button mat-icon-button  >
+    <mat-icon>notifications</mat-icon>
+  </button>
+
+  <!-- Show email and profile only on non-mobile -->
+  <ng-container *ngIf="!isMobile">
+    <button mat-icon-button>
+      <mat-icon>email</mat-icon>
+    </button>
+    <div class="profile">
+      <img src="https://i.pravatar.cc/40" alt="User" />
+      <div class="info">
+        <strong>Jane Cooper</strong>
+        <small>jane234@example.com</small>
+      </div>
+    </div>
+  </ng-container>
+</mat-toolbar>
+
+
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,70 @@
+.footer {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  border-top: 1px solid #eee;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo h4 {
+  font-size: 18px;
+  color: #333;
+  margin: 0;
+}
+
+.footer-logo span {
+  font-weight: 700;
+  color: #fa7c54;
+}
+
+.footer-section p {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0;
+}
+
+.footer-section h5 {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #fa7c54;
+  letter-spacing: 0.5px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin: 6px 0;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
